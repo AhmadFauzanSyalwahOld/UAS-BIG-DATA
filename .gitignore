@@ -1,0 +1,22 @@
+
+# Dataset mentah dan hasil pemrosesan
+dataset/raw/zip/*
+dataset/raw/csv/*
+dataset/processed/csv/*
+dataset/processed/parquet/*
+!dataset/raw/zip/.gitkeep
+!dataset/raw/csv/.gitkeep
+!dataset/processed/csv/.gitkeep
+!dataset/processed/parquet/.gitkeep
+
+# Python dan Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Log dan temporary files
+*.log
+*.tmp
