@@ -1,0 +1,864 @@
+{
+    "informasi_dataset": {
+        "nama_dataset": "Reporting Carrier On-Time Performance",
+        "sumber": "Bureau of Transportation Statistics (BTS)",
+        "url_sumber": "https://transtats.bts.gov/PREZIP/",
+        "geography": "All",
+        "field_name": "All Available Fields",
+        "tahun_awal": 2020,
+        "tahun_akhir": 2026
+    },
+    "ringkasan_dataset": {
+        "total_periode_direncanakan": 84,
+        "total_periode_memiliki_csv": 79,
+        "total_periode_tanpa_csv": 5,
+        "total_file_csv": 79,
+        "total_ukuran_bytes": 19180327736,
+        "total_ukuran_mb": 18291.79,
+        "total_ukuran_gb": 17.86,
+        "periode_tersedia": [
+            "2020-01",
+            "2020-02",
+            "2020-03",
+            "2020-04",
+            "2020-05",
+            "2020-06",
+            "2020-07",
+            "2020-08",
+            "2020-09",
+            "2020-10",
+            "2020-11",
+            "2020-12",
+            "2021-01",
+            "2021-02",
+            "2021-03",
+            "2021-04",
+            "2021-05",
+            "2021-06",
+            "2021-07",
+            "2021-08",
+            "2021-09",
+            "2021-10",
+            "2021-11",
+            "2021-12",
+            "2022-01",
+            "2022-02",
+            "2022-03",
+            "2022-04",
+            "2022-05",
+            "2022-06",
+            "2022-07",
+            "2022-08",
+            "2022-09",
+            "2022-10",
+            "2022-11",
+            "2022-12",
+            "2023-01",
+            "2023-02",
+            "2023-03",
+            "2023-04",
+            "2023-05",
+            "2023-06",
+            "2023-07",
+            "2023-08",
+            "2023-09",
+            "2023-10",
+            "2023-11",
+            "2023-12",
+            "2024-01",
+            "2024-02",
+            "2024-03",
+            "2024-04",
+            "2024-05",
+            "2024-06",
+            "2024-07",
+            "2024-08",
+            "2024-09",
+            "2024-10",
+            "2024-11",
+            "2024-12",
+            "2025-01",
+            "2025-02",
+            "2025-03",
+            "2025-04",
+            "2025-05",
+            "2025-06",
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2026-01",
+            "2026-02",
+            "2026-03",
+            "2026-04",
+            "2026-05",
+            "2026-07",
+            "2026-08",
+            "2026-09",
+            "2026-10"
+        ],
+        "periode_tanpa_csv": [
+            "2025-11",
+            "2025-12",
+            "2026-06",
+            "2026-11",
+            "2026-12"
+        ]
+    },
+    "informasi_penyimpanan": {
+        "format_data": "CSV",
+        "direktori_dataset": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\raw\\csv",
+        "direktori_metadata": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata",
+        "daftar_file": [
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_1.csv",
+                "tahun": 2020,
+                "bulan": 1,
+                "periode": "2020-01",
+                "ukuran_bytes": 273714883,
+                "ukuran_mb": 261.03,
+                "ukuran_gb": 0.2549
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_10.csv",
+                "tahun": 2020,
+                "bulan": 10,
+                "periode": "2020-10",
+                "ukuran_bytes": 158715849,
+                "ukuran_mb": 151.36,
+                "ukuran_gb": 0.1478
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_11.csv",
+                "tahun": 2020,
+                "bulan": 11,
+                "periode": "2020-11",
+                "ukuran_bytes": 164176526,
+                "ukuran_mb": 156.57,
+                "ukuran_gb": 0.1529
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_12.csv",
+                "tahun": 2020,
+                "bulan": 12,
+                "periode": "2020-12",
+                "ukuran_bytes": 167550268,
+                "ukuran_mb": 159.79,
+                "ukuran_gb": 0.156
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_2.csv",
+                "tahun": 2020,
+                "bulan": 2,
+                "periode": "2020-02",
+                "ukuran_bytes": 259082884,
+                "ukuran_mb": 247.08,
+                "ukuran_gb": 0.2413
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_3.csv",
+                "tahun": 2020,
+                "bulan": 3,
+                "periode": "2020-03",
+                "ukuran_bytes": 284488780,
+                "ukuran_mb": 271.31,
+                "ukuran_gb": 0.265
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_4.csv",
+                "tahun": 2020,
+                "bulan": 4,
+                "periode": "2020-04",
+                "ukuran_bytes": 131693594,
+                "ukuran_mb": 125.59,
+                "ukuran_gb": 0.1226
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_5.csv",
+                "tahun": 2020,
+                "bulan": 5,
+                "periode": "2020-05",
+                "ukuran_bytes": 80358920,
+                "ukuran_mb": 76.64,
+                "ukuran_gb": 0.0748
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_6.csv",
+                "tahun": 2020,
+                "bulan": 6,
+                "periode": "2020-06",
+                "ukuran_bytes": 100504544,
+                "ukuran_mb": 95.85,
+                "ukuran_gb": 0.0936
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_7.csv",
+                "tahun": 2020,
+                "bulan": 7,
+                "periode": "2020-07",
+                "ukuran_bytes": 158678199,
+                "ukuran_mb": 151.33,
+                "ukuran_gb": 0.1478
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_8.csv",
+                "tahun": 2020,
+                "bulan": 8,
+                "periode": "2020-08",
+                "ukuran_bytes": 169218381,
+                "ukuran_mb": 161.38,
+                "ukuran_gb": 0.1576
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2020_9.csv",
+                "tahun": 2020,
+                "bulan": 9,
+                "periode": "2020-09",
+                "ukuran_bytes": 145263849,
+                "ukuran_mb": 138.53,
+                "ukuran_gb": 0.1353
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_1.csv",
+                "tahun": 2021,
+                "bulan": 1,
+                "periode": "2021-01",
+                "ukuran_bytes": 162608734,
+                "ukuran_mb": 155.08,
+                "ukuran_gb": 0.1514
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_10.csv",
+                "tahun": 2021,
+                "bulan": 10,
+                "periode": "2021-10",
+                "ukuran_bytes": 255035226,
+                "ukuran_mb": 243.22,
+                "ukuran_gb": 0.2375
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_11.csv",
+                "tahun": 2021,
+                "bulan": 11,
+                "periode": "2021-11",
+                "ukuran_bytes": 247414141,
+                "ukuran_mb": 235.95,
+                "ukuran_gb": 0.2304
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_12.csv",
+                "tahun": 2021,
+                "bulan": 12,
+                "periode": "2021-12",
+                "ukuran_bytes": 249593249,
+                "ukuran_mb": 238.03,
+                "ukuran_gb": 0.2325
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_2.csv",
+                "tahun": 2021,
+                "bulan": 2,
+                "periode": "2021-02",
+                "ukuran_bytes": 148848066,
+                "ukuran_mb": 141.95,
+                "ukuran_gb": 0.1386
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_3.csv",
+                "tahun": 2021,
+                "bulan": 3,
+                "periode": "2021-03",
+                "ukuran_bytes": 199877399,
+                "ukuran_mb": 190.62,
+                "ukuran_gb": 0.1862
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_4.csv",
+                "tahun": 2021,
+                "bulan": 4,
+                "periode": "2021-04",
+                "ukuran_bytes": 202903327,
+                "ukuran_mb": 193.5,
+                "ukuran_gb": 0.189
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_5.csv",
+                "tahun": 2021,
+                "bulan": 5,
+                "periode": "2021-05",
+                "ukuran_bytes": 223415225,
+                "ukuran_mb": 213.07,
+                "ukuran_gb": 0.2081
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_6.csv",
+                "tahun": 2021,
+                "bulan": 6,
+                "periode": "2021-06",
+                "ukuran_bytes": 246991720,
+                "ukuran_mb": 235.55,
+                "ukuran_gb": 0.23
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_7.csv",
+                "tahun": 2021,
+                "bulan": 7,
+                "periode": "2021-07",
+                "ukuran_bytes": 263960368,
+                "ukuran_mb": 251.73,
+                "ukuran_gb": 0.2458
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_8.csv",
+                "tahun": 2021,
+                "bulan": 8,
+                "periode": "2021-08",
+                "ukuran_bytes": 261243639,
+                "ukuran_mb": 249.14,
+                "ukuran_gb": 0.2433
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2021_9.csv",
+                "tahun": 2021,
+                "bulan": 9,
+                "periode": "2021-09",
+                "ukuran_bytes": 242256240,
+                "ukuran_mb": 231.03,
+                "ukuran_gb": 0.2256
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_1.csv",
+                "tahun": 2022,
+                "bulan": 1,
+                "periode": "2022-01",
+                "ukuran_bytes": 241057072,
+                "ukuran_mb": 229.89,
+                "ukuran_gb": 0.2245
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_10.csv",
+                "tahun": 2022,
+                "bulan": 10,
+                "periode": "2022-10",
+                "ukuran_bytes": 258555619,
+                "ukuran_mb": 246.58,
+                "ukuran_gb": 0.2408
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_11.csv",
+                "tahun": 2022,
+                "bulan": 11,
+                "periode": "2022-11",
+                "ukuran_bytes": 247107799,
+                "ukuran_mb": 235.66,
+                "ukuran_gb": 0.2301
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_12.csv",
+                "tahun": 2022,
+                "bulan": 12,
+                "periode": "2022-12",
+                "ukuran_bytes": 251230458,
+                "ukuran_mb": 239.59,
+                "ukuran_gb": 0.234
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_2.csv",
+                "tahun": 2022,
+                "bulan": 2,
+                "periode": "2022-02",
+                "ukuran_bytes": 222744957,
+                "ukuran_mb": 212.43,
+                "ukuran_gb": 0.2074
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_3.csv",
+                "tahun": 2022,
+                "bulan": 3,
+                "periode": "2022-03",
+                "ukuran_bytes": 255138800,
+                "ukuran_mb": 243.32,
+                "ukuran_gb": 0.2376
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_4.csv",
+                "tahun": 2022,
+                "bulan": 4,
+                "periode": "2022-04",
+                "ukuran_bytes": 251128594,
+                "ukuran_mb": 239.49,
+                "ukuran_gb": 0.2339
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_5.csv",
+                "tahun": 2022,
+                "bulan": 5,
+                "periode": "2022-05",
+                "ukuran_bytes": 261183818,
+                "ukuran_mb": 249.08,
+                "ukuran_gb": 0.2432
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_6.csv",
+                "tahun": 2022,
+                "bulan": 6,
+                "periode": "2022-06",
+                "ukuran_bytes": 260451545,
+                "ukuran_mb": 248.39,
+                "ukuran_gb": 0.2426
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_7.csv",
+                "tahun": 2022,
+                "bulan": 7,
+                "periode": "2022-07",
+                "ukuran_bytes": 268960664,
+                "ukuran_mb": 256.5,
+                "ukuran_gb": 0.2505
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_8.csv",
+                "tahun": 2022,
+                "bulan": 8,
+                "periode": "2022-08",
+                "ukuran_bytes": 266189705,
+                "ukuran_mb": 253.86,
+                "ukuran_gb": 0.2479
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2022_9.csv",
+                "tahun": 2022,
+                "bulan": 9,
+                "periode": "2022-09",
+                "ukuran_bytes": 251139731,
+                "ukuran_mb": 239.51,
+                "ukuran_gb": 0.2339
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_1.csv",
+                "tahun": 2023,
+                "bulan": 1,
+                "periode": "2023-01",
+                "ukuran_bytes": 243337180,
+                "ukuran_mb": 232.06,
+                "ukuran_gb": 0.2266
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_10.csv",
+                "tahun": 2023,
+                "bulan": 10,
+                "periode": "2023-10",
+                "ukuran_bytes": 270920278,
+                "ukuran_mb": 258.37,
+                "ukuran_gb": 0.2523
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_11.csv",
+                "tahun": 2023,
+                "bulan": 11,
+                "periode": "2023-11",
+                "ukuran_bytes": 254852138,
+                "ukuran_mb": 243.05,
+                "ukuran_gb": 0.2373
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_12.csv",
+                "tahun": 2023,
+                "bulan": 12,
+                "periode": "2023-12",
+                "ukuran_bytes": 258033353,
+                "ukuran_mb": 246.08,
+                "ukuran_gb": 0.2403
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_2.csv",
+                "tahun": 2023,
+                "bulan": 2,
+                "periode": "2023-02",
+                "ukuran_bytes": 226716225,
+                "ukuran_mb": 216.21,
+                "ukuran_gb": 0.2111
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_3.csv",
+                "tahun": 2023,
+                "bulan": 3,
+                "periode": "2023-03",
+                "ukuran_bytes": 262501619,
+                "ukuran_mb": 250.34,
+                "ukuran_gb": 0.2445
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_4.csv",
+                "tahun": 2023,
+                "bulan": 4,
+                "periode": "2023-04",
+                "ukuran_bytes": 253747038,
+                "ukuran_mb": 241.99,
+                "ukuran_gb": 0.2363
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_5.csv",
+                "tahun": 2023,
+                "bulan": 5,
+                "periode": "2023-05",
+                "ukuran_bytes": 261941056,
+                "ukuran_mb": 249.81,
+                "ukuran_gb": 0.244
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_6.csv",
+                "tahun": 2023,
+                "bulan": 6,
+                "periode": "2023-06",
+                "ukuran_bytes": 261294258,
+                "ukuran_mb": 249.19,
+                "ukuran_gb": 0.2433
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_7.csv",
+                "tahun": 2023,
+                "bulan": 7,
+                "periode": "2023-07",
+                "ukuran_bytes": 272552351,
+                "ukuran_mb": 259.93,
+                "ukuran_gb": 0.2538
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_8.csv",
+                "tahun": 2023,
+                "bulan": 8,
+                "periode": "2023-08",
+                "ukuran_bytes": 272521635,
+                "ukuran_mb": 259.9,
+                "ukuran_gb": 0.2538
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2023_9.csv",
+                "tahun": 2023,
+                "bulan": 9,
+                "periode": "2023-09",
+                "ukuran_bytes": 257034132,
+                "ukuran_mb": 245.13,
+                "ukuran_gb": 0.2394
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv",
+                "tahun": 2024,
+                "bulan": 1,
+                "periode": "2024-01",
+                "ukuran_bytes": 246830488,
+                "ukuran_mb": 235.4,
+                "ukuran_gb": 0.2299
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_10.csv",
+                "tahun": 2024,
+                "bulan": 10,
+                "periode": "2024-10",
+                "ukuran_bytes": 277978726,
+                "ukuran_mb": 265.1,
+                "ukuran_gb": 0.2589
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_11.csv",
+                "tahun": 2024,
+                "bulan": 11,
+                "periode": "2024-11",
+                "ukuran_bytes": 260287863,
+                "ukuran_mb": 248.23,
+                "ukuran_gb": 0.2424
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_12.csv",
+                "tahun": 2024,
+                "bulan": 12,
+                "periode": "2024-12",
+                "ukuran_bytes": 267887743,
+                "ukuran_mb": 255.48,
+                "ukuran_gb": 0.2495
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_2.csv",
+                "tahun": 2024,
+                "bulan": 2,
+                "periode": "2024-02",
+                "ukuran_bytes": 234405431,
+                "ukuran_mb": 223.55,
+                "ukuran_gb": 0.2183
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_3.csv",
+                "tahun": 2024,
+                "bulan": 3,
+                "periode": "2024-03",
+                "ukuran_bytes": 267667796,
+                "ukuran_mb": 255.27,
+                "ukuran_gb": 0.2493
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_4.csv",
+                "tahun": 2024,
+                "bulan": 4,
+                "periode": "2024-04",
+                "ukuran_bytes": 263178177,
+                "ukuran_mb": 250.99,
+                "ukuran_gb": 0.2451
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_5.csv",
+                "tahun": 2024,
+                "bulan": 5,
+                "periode": "2024-05",
+                "ukuran_bytes": 276385363,
+                "ukuran_mb": 263.58,
+                "ukuran_gb": 0.2574
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_6.csv",
+                "tahun": 2024,
+                "bulan": 6,
+                "periode": "2024-06",
+                "ukuran_bytes": 276835835,
+                "ukuran_mb": 264.01,
+                "ukuran_gb": 0.2578
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_7.csv",
+                "tahun": 2024,
+                "bulan": 7,
+                "periode": "2024-07",
+                "ukuran_bytes": 287485513,
+                "ukuran_mb": 274.17,
+                "ukuran_gb": 0.2677
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_8.csv",
+                "tahun": 2024,
+                "bulan": 8,
+                "periode": "2024-08",
+                "ukuran_bytes": 279954110,
+                "ukuran_mb": 266.99,
+                "ukuran_gb": 0.2607
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_9.csv",
+                "tahun": 2024,
+                "bulan": 9,
+                "periode": "2024-09",
+                "ukuran_bytes": 262990818,
+                "ukuran_mb": 250.81,
+                "ukuran_gb": 0.2449
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_1.csv",
+                "tahun": 2025,
+                "bulan": 1,
+                "periode": "2025-01",
+                "ukuran_bytes": 243177378,
+                "ukuran_mb": 231.91,
+                "ukuran_gb": 0.2265
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_10.csv",
+                "tahun": 2025,
+                "bulan": 10,
+                "periode": "2025-10",
+                "ukuran_bytes": 274710359,
+                "ukuran_mb": 261.98,
+                "ukuran_gb": 0.2558
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_2.csv",
+                "tahun": 2025,
+                "bulan": 2,
+                "periode": "2025-02",
+                "ukuran_bytes": 228245475,
+                "ukuran_mb": 217.67,
+                "ukuran_gb": 0.2126
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_3.csv",
+                "tahun": 2025,
+                "bulan": 3,
+                "periode": "2025-03",
+                "ukuran_bytes": 271623365,
+                "ukuran_mb": 259.04,
+                "ukuran_gb": 0.253
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_4.csv",
+                "tahun": 2025,
+                "bulan": 4,
+                "periode": "2025-04",
+                "ukuran_bytes": 264080573,
+                "ukuran_mb": 251.85,
+                "ukuran_gb": 0.2459
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_5.csv",
+                "tahun": 2025,
+                "bulan": 5,
+                "periode": "2025-05",
+                "ukuran_bytes": 274325754,
+                "ukuran_mb": 261.62,
+                "ukuran_gb": 0.2555
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_6.csv",
+                "tahun": 2025,
+                "bulan": 6,
+                "periode": "2025-06",
+                "ukuran_bytes": 277398709,
+                "ukuran_mb": 264.55,
+                "ukuran_gb": 0.2583
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_7.csv",
+                "tahun": 2025,
+                "bulan": 7,
+                "periode": "2025-07",
+                "ukuran_bytes": 286174102,
+                "ukuran_mb": 272.92,
+                "ukuran_gb": 0.2665
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_8.csv",
+                "tahun": 2025,
+                "bulan": 8,
+                "periode": "2025-08",
+                "ukuran_bytes": 272692924,
+                "ukuran_mb": 260.06,
+                "ukuran_gb": 0.254
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_9.csv",
+                "tahun": 2025,
+                "bulan": 9,
+                "periode": "2025-09",
+                "ukuran_bytes": 254072675,
+                "ukuran_mb": 242.3,
+                "ukuran_gb": 0.2366
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_1.csv",
+                "tahun": 2026,
+                "bulan": 1,
+                "periode": "2026-01",
+                "ukuran_bytes": 244674667,
+                "ukuran_mb": 233.34,
+                "ukuran_gb": 0.2279
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_10.csv",
+                "tahun": 2026,
+                "bulan": 10,
+                "periode": "2026-10",
+                "ukuran_bytes": 282602673,
+                "ukuran_mb": 269.51,
+                "ukuran_gb": 0.2632
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_2.csv",
+                "tahun": 2026,
+                "bulan": 2,
+                "periode": "2026-02",
+                "ukuran_bytes": 232387736,
+                "ukuran_mb": 221.62,
+                "ukuran_gb": 0.2164
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_3.csv",
+                "tahun": 2026,
+                "bulan": 3,
+                "periode": "2026-03",
+                "ukuran_bytes": 276602665,
+                "ukuran_mb": 263.79,
+                "ukuran_gb": 0.2576
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_4.csv",
+                "tahun": 2026,
+                "bulan": 4,
+                "periode": "2026-04",
+                "ukuran_bytes": 270478182,
+                "ukuran_mb": 257.95,
+                "ukuran_gb": 0.2519
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_5.csv",
+                "tahun": 2026,
+                "bulan": 5,
+                "periode": "2026-05",
+                "ukuran_bytes": 276871221,
+                "ukuran_mb": 264.04,
+                "ukuran_gb": 0.2579
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_7.csv",
+                "tahun": 2026,
+                "bulan": 7,
+                "periode": "2026-07",
+                "ukuran_bytes": 286311394,
+                "ukuran_mb": 273.05,
+                "ukuran_gb": 0.2666
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_8.csv",
+                "tahun": 2026,
+                "bulan": 8,
+                "periode": "2026-08",
+                "ukuran_bytes": 275779587,
+                "ukuran_mb": 263.0,
+                "ukuran_gb": 0.2568
+            },
+            {
+                "nama_file": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2026_9.csv",
+                "tahun": 2026,
+                "bulan": 9,
+                "periode": "2026-09",
+                "ukuran_bytes": 258296398,
+                "ukuran_mb": 246.33,
+                "ukuran_gb": 0.2406
+            }
+        ]
+    },
+    "dokumentasi_laporan": [
+        {
+            "nama_file": "bts_availability_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\bts_availability_2020_2026.csv"
+        },
+        {
+            "nama_file": "download_log_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\download_log_2020_2026.csv"
+        },
+        {
+            "nama_file": "extraction_log_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\extraction_log_2020_2026.csv"
+        },
+        {
+            "nama_file": "dataset_completeness_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\dataset_completeness_2020_2026.csv"
+        },
+        {
+            "nama_file": "dataset_yearly_summary_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\dataset_yearly_summary_2020_2026.csv"
+        },
+        {
+            "nama_file": "csv_file_size_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\csv_file_size_2020_2026.csv"
+        },
+        {
+            "nama_file": "csv_yearly_size_2020_2026.csv",
+            "status": "TERSEDIA",
+            "lokasi": "c:\\Users\\Ahmad Fauzan Syalwah\\Downloads\\pyspark-flight-etl-benchmark\\UAS-BIG-DATA\\dataset\\metadata\\csv_yearly_size_2020_2026.csv"
+        }
+    ],
+    "waktu_pembuatan_metadata": "2026-12-28T13:48:58.002788+08:00"
+}
