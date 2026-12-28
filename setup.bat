@@ -8,10 +8,10 @@ echo ==================================================
 
 echo.
 echo [1/5] Membuat virtual environment...
-py -3.13 -m venv .venv
+py -3.12 -m venv .venv
 
 if errorlevel 1 (
-    echo ERROR: Python 3.13 belum tersedia.
+    echo ERROR: Python 3.12 belum tersedia.
     pause
     exit /b 1
 )
