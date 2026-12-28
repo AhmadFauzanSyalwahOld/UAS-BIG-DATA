@@ -11,11 +11,11 @@ Membangun ETL pipeline PySpark untuk data penerbangan dan membandingkan waktu ek
 
 | Pekan | Tahapan | Penanggung Jawab |
 |-------|---------|------------------|
-| 11 | Ingestion & pemeriksaan schema | Bojoang |
-| 12 | ETL & Parquet | Ripal Volvo |
-| 13 | Visualisasi & finalisasi | Caaa_ |
-| 14 | Presentasi | Ekkii |
-| 15 | Presentasi | Ocankk |
+| 11 | Ingestion & pemeriksaan schema |Muhammad Alif|
+| 12 | ETL & Parquet |Muhammad Alif Ripaldi|
+| 13 | Visualisasi & finalisasi |Muhammad Aqsha Ridwan|
+| 14 | Presentasi |Rezki Haedil Safitrah|
+| 15 | Presentasi |Ahmad Fauzan Syalwah|
 
 ## Dataset
 - **Sumber:** [isi]
