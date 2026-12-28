@@ -1,7 +1,7 @@
 # Flight ETL Benchmark: CSV vs Parquet dengan PySpark
 
 Proyek Akhir Big Data | Kategori A: Batch ETL & Parquet Benchmark
-**Kelompok:** [nomor/nama kelompok]
+**Kelompok:** Ada2 Ji Itu
 **Repositori:** https://github.com/AhmadFauzanSyalwahOld/UAS-BIG-DATA
 
 ## Tujuan
@@ -11,11 +11,23 @@ Membangun ETL pipeline PySpark untuk data penerbangan dan membandingkan waktu ek
 
 | Pekan | Tahapan | Penanggung Jawab |
 |-------|---------|------------------|
-| 11 | Ingestion & pemeriksaan schema |Muhammad Alif|
-| 12 | ETL & Parquet |Muhammad Alif Ripaldi|
-| 13 | Visualisasi & finalisasi |Muhammad Aqsha Ridwan|
-| 14 | Presentasi |Rezki Haedil Safitrah|
-| 15 | Presentasi |Ahmad Fauzan Syalwah|
+| 11 | Ingestion & pemeriksaan schema | Muhammad Alif |
+| 12 | ETL & Parquet | Muhammad Alif Ripaldi |
+| 13 | Visualisasi & finalisasi | Muhammad Aqsha Ridwan |
+| 14 | Presentasi | Rezki Haedil Safitrah |
+| 15 | Presentasi | Ahmad Fauzan Syalwah |
+
+## Pembagian Tanggung Jawab Utama
+
+| No. | Nama Anggota | Tanggung Jawab |
+|---:|---|---|
+| 1 | Muhammad Alif | Data Acquisition & Ingestion |
+| 2 | Ahmad Fauzan Syalwah | Data Ingestion & Schema Validation |
+| 3 | Muhammad Alif Ripaldi | Data Exploration & Data Quality |
+| 4 | Muhammad Aqsha Ridwan | ETL Pipeline & Data Transformation |
+| 5 | Rezki Haedil Safitrah | Benchmarking & Performance Analysis |
+
+Seluruh anggota tetap melakukan integrasi, review, dan pengujian bersama.
 
 ## Dataset
 - **Sumber:** [isi]
