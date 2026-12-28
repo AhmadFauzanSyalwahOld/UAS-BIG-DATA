@@ -6,60 +6,80 @@ Proyek Akhir Big Data | Kategori A: Batch ETL & Parquet Benchmark
 
 **Repositori:** https://github.com/AhmadFauzanSyalwahOld/UAS-BIG-DATA
 
-## Tujuan
+Tujuan
+
 Membangun ETL pipeline PySpark untuk data penerbangan dan membandingkan waktu eksekusi serta ukuran penyimpanan format CSV vs Parquet.
 
-## Anggota
-
-| Pekan | Tahapan | Penanggung Jawab |
-|-------|---------|------------------|
-| 11 | Ingestion & pemeriksaan schema | Muhammad Alif |
-| 12 | ETL & Parquet | Muhammad Alif Ripaldi |
-| 13 | Visualisasi & finalisasi | Muhammad Aqsha Ridwan |
-| 14 | Presentasi | Rezki Haedil Safitrah |
-| 15 | Presentasi | Ahmad Fauzan Syalwah |
-
-## Pembagian Tanggung Jawab Utama
-
-| No. | Nama Anggota | Tanggung Jawab |
-|---:|---|---|
-| 1 | Muhammad Alif | Data Acquisition & Ingestion |
-| 2 | Ahmad Fauzan Syalwah | Data Ingestion & Schema Validation |
-| 3 | Muhammad Alif Ripaldi | Data Exploration & Data Quality |
-| 4 | Muhammad Aqsha Ridwan | ETL Pipeline & Data Transformation |
-| 5 | Rezki Haedil Safitrah | Benchmarking & Performance Analysis |
+Anggota
+Pekan	Tahapan	Penanggung Jawab
+11	Ingestion & pemeriksaan schema	Muhammad Alif
+12	ETL & Parquet	Muhammad Alif Ripaldi
+13	Visualisasi & finalisasi	Muhammad Aqsha Ridwan
+14	Presentasi	Rezki Haedil Safitrah
+15	Presentasi	Ahmad Fauzan Syalwah
+Pembagian Tanggung Jawab Utama
+No.	Nama Anggota	Tanggung Jawab
+1	Muhammad Alif	Data Acquisition & Ingestion
+2	Ahmad Fauzan Syalwah	Data Ingestion & Schema Validation
+3	Muhammad Alif Ripaldi	Data Exploration & Data Quality
+4	Muhammad Aqsha Ridwan	ETL Pipeline & Data Transformation
+5	Rezki Haedil Safitrah	Benchmarking & Performance Analysis
 
 Seluruh anggota tetap melakukan integrasi, review, dan pengujian bersama.
 
-## Dataset
-- **Sumber:** [isi]
-- **Format:** CSV per tahun, total [isi] MB (> 5000 MB)
-- **Struktur:** `dataset/raw/csv/<tahun>/*.csv` (tidak diunggah ke repo)
+Dataset
+Sumber: [isi]
+Format: CSV per tahun, total [isi] MB (> 5000 MB)
+Lokasi: folder dataset/ (tidak diunggah ke repo karena ukurannya)
+Struktur yang diharapkan: dataset/raw/csv/<tahun>/*.csv
+Struktur Repositori
+UAS-BIG-DATA/
+├── dataset/          # data mentah, tidak diunggah ke repo
+├── logs/             # log eksekusi
+├── notebooks/
+│   ├── Pertemuan_09.ipynb
+│   ├── Pertemuan_10.ipynb
+│   ├── Pertemuan_11.ipynb   # ingestion, pemeriksaan schema, penggabungan CSV
+│   ├── Pertemuan_12.ipynb   # ETL & penyimpanan Parquet
+│   ├── Pertemuan_13.ipynb   # visualisasi & finalisasi
+│   ├── Pertemuan_14.ipynb
+│   ├── Pertemuan_15.ipynb
+│   └── Pertemuan_16.ipynb
+├── reports/          # draf laporan akhir
+├── results/          # hasil benchmark dan grafik
+├── tests/            # pengujian
+├── .gitignore
+├── LICENSE
+├── README_PROJECT.md
+├── requirements.txt  # daftar library Python
+└── setup.bat         # skrip instalasi di Windows
 
-## Environment
-Spark `local[*]`, PySpark [versi], Python [versi], platform [isi].
+Catatan: isi tiap notebook (Pertemuan_09 sampai 16) perlu dicocokkan lagi dengan tahapan di tabel Anggota. Nama dan isi file di atas mengikuti screenshot repo.
 
-## Pipeline
-Ingestion CSV → pemeriksaan schema → penggabungan → transformasi PySpark → penyimpanan Parquet → benchmark → visualisasi.
-Seluruh transformasi memakai PySpark DataFrame API atau Spark SQL.
+Environment
 
-## Cara Menjalankan
-1. Clone repo dan letakkan dataset di `dataset/raw/csv/<tahun>/`.
-2. Jalankan `notebooks/ETL_Flight_CSV_vs_Parquet_PySpark.ipynb` dari atas ke bawah.
-3. Commit dan push dari terminal.
+Spark local[*], PySpark [versi], Python [versi], platform [isi]. Instalasi library: pip install -r requirements.txt. Untuk Windows, bisa juga jalankan setup.bat.
 
-## Hasil Benchmark
+Pipeline
 
-| Skenario | Format | Waktu (detik) | Ukuran (MB) |
-|----------|--------|---------------|-------------|
-| Ingestion | CSV | [isi] | [isi] |
-| Ingestion | Parquet | [isi] | [isi] |
-| Agregasi per tahun | CSV | [isi] | - |
-| Agregasi per tahun | Parquet | [isi] | - |
+Ingestion CSV → pemeriksaan schema → penggabungan → transformasi PySpark → penyimpanan Parquet → benchmark → visualisasi. Seluruh transformasi memakai PySpark DataFrame API atau Spark SQL.
 
-## Kesimpulan
+Cara Menjalankan
+Clone repo, lalu jalankan setup.bat atau pip install -r requirements.txt.
+Letakkan dataset di dataset/raw/csv/<tahun>/.
+Jalankan notebook di folder notebooks/ secara berurutan, dari Pertemuan_11 hingga Pertemuan_13.
+Hasil benchmark dan grafik tersimpan di results/.
+Commit dan push dari terminal.
+Hasil Benchmark
+Skenario	Format	Waktu (detik)	Ukuran (MB)
+Ingestion	CSV	[isi]	[isi]
+Ingestion	Parquet	[isi]	[isi]
+Agregasi per tahun	CSV	[isi]	-
+Agregasi per tahun	Parquet	[isi]	-
+Kesimpulan
+
 [Isi setelah benchmark selesai.]
 
-## Referensi
-- [Sumber dataset]
-- https://spark.apache.org/docs/latest/api/python/
+Referensi
+[Sumber dataset]
+https://spark.apache.org/docs/latest/api/python
