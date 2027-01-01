@@ -1,0 +1,5 @@
+Kategori,Indikator,CSV,Parquet,Satuan
+Penyimpanan,Ukuran File,5749.2,862.6,MB
+Pembacaan,Waktu Membaca,17.49,0.54,Detik
+Penulisan,Waktu Menulis,232.53,252.47,Detik
+Query,Waktu Agregasi,66.96,7.0,Detik

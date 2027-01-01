@@ -1,0 +1,15 @@
+﻿Parameter,Nilai
+Jumlah Record,33579739
+Jumlah Kolom,36
+Jumlah File CSV,100
+Jumlah File Parquet,100
+Cakupan Tahun,2022–2026
+Spark Version,4.3.0
+Java Version,17.0.21.1
+Mode Eksekusi Spark,local[1]
+Shuffle Partitions,4
+Prosesor,"Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+Jumlah Core,8
+Kapasitas RAM,15.75 GB
+Ukuran Penyimpanan CSV (MB),5749.2
+Ukuran Penyimpanan Parquet (MB),862.6
